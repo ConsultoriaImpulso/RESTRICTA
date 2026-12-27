@@ -1,6 +1,6 @@
 // AUTOGENERADO por scripts/build-dataset.mjs — NO EDITAR A MANO.
 // Fuente: data/zbe.csv (export del Google Sheets)
-// Generado: 2026-12-27T05:55:49.320Z
+// Generado: 2026-12-27T13:30:53.028Z
 const DATASET = {
   "catalogos": {
     "grupos_perfil": [
